@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>👍To do list</title>
+
+      <style>
+        body {
+            background-color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center
+            ;
+            align-items: center;
+            height: 100vh;
+        }
+        .todo-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 300px;
+            box-shadow: 0 0 10px black;
+            width: 300px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 75%;
+            padding: 8px;
+            border: 1px solid gray;
+
+        border: none;
+        border-radius: 5px;
+        outline: none;
+        }
+        button {
+            padding: 8px;
+            background: black;
+            color: white;
+            border: none;
+            border-radius: 5px
+            ;
+            cursor: pointer;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+
+        }
+
+        li {
+            background: #eee;
+            padding: 8px;
+            margin-bottom: 5px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        li.completed {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        .delete-btn {
+            background: red;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            padding: 3px 7px;
+        }
+
+        
+         </style>
+
+         <body>
+            <div class="todo-container">
+                <h2>👌 To-Do list</h2>
+                <input type="text" id="taskInput" placeholder="Enter a task ">
+                <button onclick="addtask()">Add</button>
+                <ul id="taskList"></ul
+                    >
+            </div
+        >
+
+        <script src="script.js"></script>
+         </body>
+    </head>
+</html>
